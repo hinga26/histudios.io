@@ -239,7 +239,7 @@ footer p:last-child{max-width:48em}
   .hero picture{width:100%;-webkit-mask:none;mask:none}
   .hero picture img,.hero>img{object-position:46% 100%}
   .hero::after{background:linear-gradient(rgb(11 23 48/.5),transparent 45%,transparent 72%,var(--navy))}
-  nav{justify-content:space-between;gap:0 20px;padding-block:16px}
+  nav{justify-content:space-between;gap:0 9px;padding-block:16px}
   .logo{flex:1 0 100%}
   .logo img{height:44px;margin-inline:auto}
   .crest{height:104px}
@@ -253,6 +253,7 @@ footer p:last-child{max-width:48em}
   .ring text{font-size:27px}
   .short h1{top:auto;bottom:36px}
   .hero.short>img{object-position:var(--phone,0 100%)}
+  .hero.short.table>img{top:-40%;height:134%;-webkit-mask:linear-gradient(#000 74%,transparent 90%);mask:linear-gradient(#000 74%,transparent 90%)}
   .close{padding-left:var(--gutter)}
   .room{grid-template-columns:1fr}
   .end{min-height:92svh}
@@ -278,7 +279,7 @@ footer p:last-child{max-width:48em}
   .streams>div{grid-template-columns:1fr}
   .source span{display:block}
   .why img{width:100%}
-  nav{font-size:15px}
+  nav{font-size:clamp(12.5px,3.85vw,15px)}
   .door h1{text-align:left}
   .door main{grid-template-columns:1fr;align-items:start;align-content:start;padding-top:40px}
   .button{display:block;text-align:center}
