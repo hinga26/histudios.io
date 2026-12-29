@@ -47,8 +47,9 @@ h1 .date{display:block;font-size:clamp(16px,1.25vw,21px);margin-top:.9em}
 @keyframes write{from{clip-path:inset(-20% 100% -20% -5%)}to{clip-path:inset(-20% -10% -20% -5%)}}
 /* About page */
 .short{height:62svh;min-height:440px;max-height:720px}
-.hero.short>img{position:absolute;inset:0;z-index:-1;object-position:50% 92%}
+.hero.short>img{position:absolute;inset:0;z-index:-1;object-position:var(--wide,50% 92%)}
 .next{padding-top:0}
+@media(min-width:701px){.hero.short.aside>img{left:auto;width:64%;-webkit-mask:linear-gradient(90deg,transparent,#000 46%);mask:linear-gradient(90deg,transparent,#000 46%)}}
 .founder{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 6vw;align-items:start}
 .founder>img{width:100%;height:auto;position:sticky;top:40px}
 .founder h2{font-size:clamp(28px,2.7vw,46px);margin-bottom:.7em}
@@ -245,7 +246,7 @@ footer p:last-child{max-width:48em}
   .ring{width:calc(100% + 24px);margin-inline:-12px}
   .ring text{font-size:27px}
   .short h1{top:auto;bottom:36px}
-  .hero.short>img{object-position:0 100%}
+  .hero.short>img{object-position:var(--phone,0 100%)}
   .close{padding-left:var(--gutter)}
   .room{grid-template-columns:1fr}
   .end{min-height:92svh}
