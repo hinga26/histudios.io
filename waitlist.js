@@ -11,7 +11,6 @@
       const reply = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
       const { status } = await reply.json();
       if (status !== 'success') throw 0;
-      done.querySelector('.to').textContent = form.email.value;
       document.querySelector('.join').hidden = true;
       done.hidden = false;
       done.focus({ preventScroll: true });
